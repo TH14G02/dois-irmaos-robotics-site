@@ -52,7 +52,7 @@ export const empresa = {
     {
       nome: "Thiago Emanuel Cardozo Rodrigues",
       cargo: "Gestão de produtos, UX/UI e Design.",
-      foto: "/images/sheldon.png",
+      foto: "/images/thiago.png",
       alt: "Foto de Thiago Emanuel Cardozo Rodrigues",
       descricao: "Fundador da Dois Irmãos Robotics, se juntou ao irmão para fundar a Dois Irmãos Robotics, com o propósito de espalhar a mesma alegria que um dia os animatrônicos lhe trouxeram."
     },
