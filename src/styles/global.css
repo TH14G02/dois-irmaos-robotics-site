@@ -2,18 +2,24 @@
 :root {
   /* Paleta de Cores baseada no Logo */
   --cor-primaria: #0d1520; /* Quase preto */
-  --cor-secundaria: #0058ec; /* Azul escuro do degradê (links e botões) */
-  --cor-destaque: #008ff7; /* Azul claro do degradê (decorativo) */
-  --cor-fundo: #ffffff;
-  --cor-fundo-alt: #f8fafc;
+  --cor-secundaria: #9d4ed0; /* Azul escuro do degradê (links e botões) */
+  --cor-destaque: #3c096c; /* Azul claro do degradê (decorativo) */
+  --cor-fundo: #0d1520;
+  --cor-fundo-cartao: #fff1c1;
+  --cor-fundo-alt: #0d1520;
   --cor-texto: #334155;
   --cor-texto-secundario: #64748b;
+  --cor-texto-primaria: #ffffff;
   --cor-texto-invertido: #ffffff;
   --cor-texto-invertido-suave: #cbd5e1;
-  --cor-borda: #e2e8f0;
-  
+  --cor-borda: #ffb703;
+
+
   /* Variável para o Hero */
-  --cor-hero-fim: #00224d;
+  --cor-hero-fim: #ffb703;
+
+  /* Variável para o Hero */
+  --cor-hero-inicio: #5a189a;
 
   /* Degradês Globais */
   --degrade-marca: linear-gradient(
@@ -23,7 +29,7 @@
   );
   --degrade-hero: linear-gradient(
     135deg,
-    var(--cor-primaria),
+    var(--cor-hero-inicio),
     var(--cor-hero-fim)
   );
 
@@ -56,7 +62,7 @@ main {
 }
 
 h1, h2, h3 {
-  color: var(--cor-primaria);
+  color: var(--cor-texto-primaria);
   line-height: 1.2;
   margin-bottom: 1rem;
 }
