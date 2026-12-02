@@ -1,0 +1,349 @@
+
+/* =========================================
+   PÁGINA INDEX
+========================================= */
+
+.hero {
+    background: var(--degrade-hero);
+    color: var(--cor-texto-invertido);
+    padding: 6rem 0;
+}
+
+.hero h1 {
+    color: var(--cor-texto-invertido);
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+    max-width: 800px;
+}
+
+.hero-descricao {
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    max-width: 700px;
+    margin-bottom: 2rem;
+    color: var(--cor-fundo);
+}
+
+.publico h2 {
+    margin-bottom: 2rem;
+}
+
+.container-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+
+.texto-publico {
+    margin-bottom: 0;
+    font-size: 1.125rem;
+    color: var(--cor-texto-secundario);
+}
+
+.titulo-publico {
+    color: var(--cor-texto-invertido);
+}
+
+.fachada-container {
+    border: 3px solid var(--cor-botao);
+    box-shadow: 1px 2px 2px var(--cor-botao-hover);
+    border-radius: 5px;
+    margin: 0 auto 15px auto;
+
+    width: 100%;
+    max-width: 1260px;
+    height: clamp(200px, 32vw, 400px);
+
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fachada-container:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 12px var(--cor-botao-hover);
+}
+
+.fachada-imagem {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* =========================================
+   PÁGINA SOBRE
+========================================= */
+
+.bloco-texto {
+    margin-bottom: 3rem;
+    max-width: 800px;
+    color: var(--cor-texto-invertido);
+}
+
+.bloco-texto h1 {
+    color: var(--cor-texto-invertido);
+}
+
+.historia {
+    font-size: 1.125rem;
+}
+
+.historia-titulo {
+    color: var(--cor-fundo-alt);
+}
+
+.grid-missao-visao {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 2rem;
+}
+
+.grid-missao-visao h2 {
+    font-size: 1.5rem;
+    color: var(--cor-secundaria);
+}
+
+.titulo-valores {
+    margin-bottom: 2rem;
+    color: var(--cor-texto-invertido);
+}
+
+.grid-valores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 2rem;
+}
+
+.grid-valores h3 {
+    font-size: 1.25rem;
+    color: var(--cor-secundaria);
+    margin-bottom: 0.5rem;
+}
+
+
+/* =========================================
+   PÁGINA CONTATO
+========================================= */
+
+.cabecalho-secao {
+    margin-bottom: 3rem;
+}
+
+.cabecalho-secao p {
+    font-size: 1.125rem;
+    color: var(--cor-texto-invertido);
+    max-width: 600px;
+}
+
+.cabecalho-secao h1 {
+    color: var(--cor-texto-invertido);
+}
+
+.grid-contato {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 2rem;
+}
+
+.grid-contato h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--cor-secundaria);
+}
+
+address {
+    font-style: normal;
+}
+
+.grid-contato p {
+    margin-bottom: 0.5rem;
+}
+
+.grid-contato p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   PÁGINA EQUIPE
+========================================= */
+
+.grid-equipe {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 2rem;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.card-membro-conteudo {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.foto-perfil {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1.25rem;
+    border: 4px solid var(--cor-borda);
+}
+
+.info-membro h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.cargo {
+    display: inline-block;
+    color: var(--cor-secundaria);
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 1rem;
+}
+
+.descricao-membro {
+    font-size: 0.95rem;
+    color: var(--cor-texto-secundario);
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 4rem 0;
+    }
+
+    .fachada-container {
+        height: 280px;
+    }
+
+    .container-texto {
+        padding: 0 1rem;
+    }
+
+    .grid-missao-visao,
+    .grid-valores,
+    .grid-contato,
+    .grid-equipe {
+        gap: 1.5rem;
+    }
+
+    .bloco-texto {
+        margin-bottom: 2rem;
+    }
+
+    .cabecalho-secao {
+        margin-bottom: 2rem;
+    }
+}
+
+
+/* =========================================
+   CELULARES
+========================================= */
+
+@media (max-width: 480px) {
+
+    .hero {
+        padding: 3rem 0;
+    }
+
+    .hero h1 {
+        margin-bottom: 1rem;
+    }
+
+    .hero-descricao {
+        margin-bottom: 1.5rem;
+    }
+
+    .fachada-container {
+        height: 210px;
+        border-width: 2px;
+    }
+
+    .fachada-container:hover {
+        transform: none;
+    }
+
+    .container-texto {
+        padding: 0 0.5rem;
+    }
+
+    .texto-publico {
+        font-size: 1rem;
+    }
+
+    .historia {
+        font-size: 1rem;
+    }
+
+    .grid-missao-visao,
+    .grid-valores,
+    .grid-contato,
+    .grid-equipe {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .grid-missao-visao h2,
+    .grid-contato h2 {
+        font-size: 1.3rem;
+    }
+
+    .titulo-valores {
+        margin-bottom: 1.5rem;
+    }
+
+    .foto-perfil {
+        width: 120px;
+        height: 120px;
+    }
+
+    .cabecalho-secao {
+        margin-bottom: 1.5rem;
+    }
+
+    .cabecalho-secao p {
+        font-size: 1rem;
+    }
+}
+
+
+/* =========================================
+   CELULARES PEQUENOS
+========================================= */
+
+@media (max-width: 360px) {
+
+    .hero {
+        padding: 2.5rem 0;
+    }
+
+    .fachada-container {
+        height: 180px;
+    }
+
+    .container-texto {
+        padding: 0;
+    }
+
+    .foto-perfil {
+        width: 110px;
+        height: 110px;
+    }
+}
