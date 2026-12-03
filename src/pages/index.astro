@@ -8,10 +8,11 @@ import { empresa } from "../data/empresa.js";
     titulo="Início"
     descricao={`Bem-vindo à ${empresa.nome}. ${empresa.slogan}`}
 >
-    <div class="fachada-container">
-        <img class="fachada-imagem" src="/images/fachada.jpg" alt="foto da fachada">
-    </div>
+    
     <section class="hero">
+        <div class="fachada-container">
+            <img class="fachada-imagem" src="/images/fachada.jpg" alt="foto da fachada">
+        </div>
         <div class="container">
             <h1>{empresa.slogan}</h1>
             <p class="hero-descricao">{empresa.missao}</p>

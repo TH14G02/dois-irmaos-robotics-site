@@ -6,7 +6,7 @@
 .hero {
     background: var(--degrade-hero);
     color: var(--cor-texto-invertido);
-    padding: 6rem 0;
+    padding: 0 0 25px 0;
 }
 
 .hero h1 {
@@ -51,20 +51,16 @@
     border: 3px solid var(--cor-botao);
     box-shadow: 1px 2px 2px var(--cor-botao-hover);
     border-radius: 5px;
-    margin: 0 auto 15px auto;
-
+    margin: 0 auto 25px auto;
+    
     width: 100%;
-    max-width: 1260px;
+    max-width: 100%;
     height: clamp(200px, 32vw, 400px);
 
     overflow: hidden;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.fachada-container:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 6px 12px var(--cor-botao-hover);
-}
 
 .fachada-imagem {
     width: 100%;
